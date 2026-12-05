@@ -83,7 +83,7 @@ IL10_system_emulator() {
       apt-get install "${INSTALL_APP_LIST[@]}" -y --no-install-recommends
 
       download_file "uml-utilities.deb" "${UML_UTILITIES_URL}" "external/uml-utilities.deb"
-      dpkg -i "external/uml-utilities.deb"
+      apt-get install -y ./external/uml-utilities.deb
       rm -f "external/uml-utilities.deb"
 
       download_file "busybox.zip" "https://github.com/EMBA-support-repos/EMBA_emulation_kernel-v4.1.52/releases/download/4.1.52-init/busybox-v${BB_VER}.zip" "external/EMBA_Live_bins/busybox.zip"
